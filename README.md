@@ -1,15 +1,5 @@
 <h1 align="center">Hi 👋, I'm Aman Srivastava</h1>
 <p align="center"><b>Full Stack &amp; Backend Developer · B.Tech CSE '27 · Bennett University</b></p>
- 
-<p align="center">
-<a href="https://linkedin.com/in/aman-srivastava-75105928a">![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)</a>
-<a href="https://leetcode.com/u/amansrivastav6869/">![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)</a>
-<a href="https://codolio.com/profile/aman6869">![Codolio](https://img.shields.io/badge/Codolio-6C47FF?style=for-the-badge)</a>
-<a href="mailto:amansrivastav6869@gmail.com">![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)</a>
-</p>
- 
----
- 
 ## 💫 About Me
  
 - 💼 Former SDE Intern at **OneStack**: backend migration, data pipelines and test automation
